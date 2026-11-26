@@ -1,0 +1,31 @@
+{
+  "name": "Demo Barber",
+  "timezone": "Europe/Kyiv",
+  "address": "вул. Прикладна, 1",
+  "phone": "+380 00 000 00 00",
+  "map_url": "",
+  "slot_minutes": 30,
+  "days_ahead": 7,
+  "min_lead_minutes": 30,
+  "reminder_hours": 2,
+  "hours": {
+    "mon": ["10:00", "20:00"],
+    "tue": ["10:00", "20:00"],
+    "wed": ["10:00", "20:00"],
+    "thu": ["10:00", "20:00"],
+    "fri": ["10:00", "20:00"],
+    "sat": ["10:00", "18:00"],
+    "sun": null
+  },
+  "services": [
+    {"id": "cut", "name": "Чоловіча стрижка", "price": 500, "minutes": 60},
+    {"id": "beard", "name": "Оформлення бороди", "price": 300, "minutes": 30},
+    {"id": "combo", "name": "Стрижка + борода", "price": 700, "minutes": 90},
+    {"id": "kids", "name": "Дитяча стрижка", "price": 350, "minutes": 45}
+  ],
+  "masters": [
+    {"id": "m1", "name": "Олександр"},
+    {"id": "m2", "name": "Дмитро"},
+    {"id": "m3", "name": "Максим"}
+  ]
+}
